@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blacktide — Bajak Laut Laut Hitam</title>
+<link rel="icon" href="data:,">
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #06141e;
+    color: #f4ead2;
+    font-family: Georgia, 'Times New Roman', serif;
+  }
+  .wrap {
+    width: 1280px;
+    margin: 0 auto;
+    padding: 18px 0 28px;
+  }
+  h1 {
+    margin: 0 0 4px;
+    font-size: 26px;
+    color: #f2c14e;
+    letter-spacing: 2px;
+  }
+  p {
+    margin: 4px 0 14px;
+    color: #b9c9c4;
+    font-size: 15px;
+  }
+  canvas {
+    display: block;
+    width: 1280px;
+    height: 720px;
+    background: #0b3d5c;
+    border-radius: 6px;
+  }
+  .hint {
+    margin-top: 10px;
+    font-size: 14px;
+    color: #b9c9c4;
+  }
+  .hint b { color: #f4ead2; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>BLACKTIDE</h1>
+  <p>A tale of the black sea — sail a charted sea, outgun the Redwake sloops, dig up the X-marked treasure.</p>
+  <canvas id="game" width="1280" height="720"></canvas>
+  <p class="hint"><b>A / D</b> steer &nbsp;·&nbsp; <b>W / S</b> hoist or strike sail &nbsp;·&nbsp; <b>SPACE</b> port guns &nbsp;·&nbsp; <b>SHIFT</b> starboard guns &nbsp;·&nbsp; <b>Q / E</b> aim the cannon arc &nbsp;·&nbsp; <b>F</b> swap arc side &nbsp;·&nbsp; <b>M</b> mute &nbsp;·&nbsp; <b>R</b> rematch</p>
+  <p class="hint">Sail with the wind at your back for full speed. Gold weighs the ship down — spend it wisely, or just keep plundering. Sink 3 Redwake sloops to win the sea.</p>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
